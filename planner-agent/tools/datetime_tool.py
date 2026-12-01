@@ -1,0 +1,14 @@
+from datetime import datetime
+from zoneinfo import ZoneInfo
+
+
+def get_current_datetime():
+    now = datetime.now(ZoneInfo("Asia/Kolkata"))
+
+    return {
+        "date": now.strftime("%Y-%m-%d"),
+        "time": now.strftime("%H:%M:%S"),
+        "day": now.strftime("%A"),
+        "timezone": "Asia/Kolkata",
+        "formatted": now.strftime("%d %B %Y, %A, %I:%M %p"),
+    }

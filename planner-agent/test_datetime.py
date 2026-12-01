@@ -1,0 +1,10 @@
+from tools.datetime_tool import get_current_datetime
+
+
+result = get_current_datetime()
+
+print("Current Date:", result["date"])
+print("Current Time:", result["time"])
+print("Day:", result["day"])
+print("Timezone:", result["timezone"])
+print("Formatted:", result["formatted"])
